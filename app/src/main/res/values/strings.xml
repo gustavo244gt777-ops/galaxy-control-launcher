@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galaxy Control Launcher</string>
+    <string name="accessibility_service_label">Galaxy Control — controle sem root</string>
+    <string name="accessibility_service_description">Permite ao Galaxy Control Launcher executar, somente quando você toca nos botões de teste do app, ações globais (Voltar, Home, Recentes) e gestos (toque é swipe) via Acessibilidade. O serviço não le o conteúdo da tela, não coleta e não envia dados.</string>
+</resources>
